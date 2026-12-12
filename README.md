@@ -1,5 +1,9 @@
 # App Namespace Experiments
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1456651217.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872136575&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 实验性 Zygisk 模块，包含 ART 只读句柄重开、应用启动前的私有 Oplus overlay 隔离。普通应用按 UID 启用；v0.2.1 增加按 Android 用户和包名选择隔离服务。默认不对任何应用启用。
 
 **尚未全部通过 Native Detector 7.7.0。** v0.2.1 本机首次实测中，Oplus 可疑挂载警告已消失，重启后此前的 Magic Mount 再次出现。该版本不宣称解决 Magic Mount。v0.2 的同次开机对照仅确认主应用 Oplus 隔离将可疑挂载从两条降至一条。
